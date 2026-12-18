@@ -5,7 +5,7 @@
 
 Here are some ideas to get you started:-->
 
-### CS Grad Student | Autodidact | F1 | Football
+### CS and UX Grad Student | Autodidact | F1 | Football
 
 - 🔭 I’m currently learning design concepts and theory on how to provide a better experience for the user.
 - 🌱 I’m currently learning a lot about the field of UI/UX designing and am taking in the joy of learning something new.
@@ -23,9 +23,6 @@ Here are some ideas to get you started:-->
 [<img align="left" alt="iimashfaaq | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
 <br />
 
-[telegram]: https://t.me/iim_ashfaaq/
-[twitter]: https://twitter.com/iimashfaaq
-[instagram]: https://www.instagram.com/iim_ash/
 [linkedin]: https://linkedin.com/in/iimashfaaq
 
 ### Languages and Tools :
